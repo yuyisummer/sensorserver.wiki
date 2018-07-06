@@ -5,4 +5,5 @@ Welcome to the sensorserver wiki!
 
 
 
-by：小小小小郁
+by：15软J物联网项目组
+没错，学生党
